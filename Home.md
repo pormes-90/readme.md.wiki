@@ -10,7 +10,21 @@ Welcome to the readme.md wiki!
 
 ---
 
-# 🤖 TELEGRAM BOT
+# ⚡ NEON SYSTEM
+
+<p align="center">
+  <img src="https://media.giphy.com/media/l0HlNaQ6gWfllcjDO/giphy.gif" width="400">
+</p>
+
+![Status](https://img.shields.io/badge/status-online-green)
+![Version](https://img.shields.io/badge/version-1.0-blue)
+
+## RUN SYSTEM
+```bash
+git clone https://github.com/user/repo
+python main.py
+
+# 🤖 BOT
 
 <p align="center">
   <img src="https://media.giphy.com/media/bcKmIWkUMCjVm/giphy.gif" width="300">
