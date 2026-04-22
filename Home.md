@@ -25,6 +25,21 @@ Welcome to the readme.md wiki!
   <img src="https://media.giphy.com/media/bcKmIWkUMCjVm/giphy.gif" width="700">
 </p>
 
+# 💀 DARKNET PROJECT
+
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=FF0000&size=22&center=true&vCenter=true&lines=Initializing+System...;Bypassing+Security...;Access+Granted+✔" />
+</p>
+
+## STATUS
+SYSTEM: ACTIVE  
+FIREWALL: BYPASSED  
+MODE: STEALTH
+
 ## Features
 - Auto reply
 - Spam filter
