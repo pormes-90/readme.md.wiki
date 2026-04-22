@@ -13,7 +13,7 @@ Welcome to the readme.md wiki!
 # ⚡ NEON SYSTEM
 
 <p align="center">
-  <img src="https://media.giphy.com/media/l0HlNaQ6gWfllcjDO/giphy.gif" width="400">
+  <img src="https://media.giphy.com/media/l0HlNaQ6gWfllcjDO/giphy.gif" width="700">
 </p>
 
 ![Status](https://img.shields.io/badge/status-online-green)
