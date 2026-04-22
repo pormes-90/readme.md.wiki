@@ -10,6 +10,17 @@ Welcome to the readme.md wiki!
 
 ---
 
+# 🤖 TELEGRAM BOT
+
+<p align="center">
+  <img src="https://media.giphy.com/media/bcKmIWkUMCjVm/giphy.gif" width="300">
+</p>
+
+## Features
+- Auto reply
+- Spam filter
+- AI response
+
 ## 🧭 Home
 - Intro project
 - cara install singkat
