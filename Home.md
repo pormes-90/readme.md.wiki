@@ -19,11 +19,6 @@ Welcome to the readme.md wiki!
 ![Status](https://img.shields.io/badge/status-online-green)
 ![Version](https://img.shields.io/badge/version-1.0-blue)
 
-## RUN SYSTEM
-```bash
-git clone https://github.com/user/repo
-python main.py
-
 # 🤖 BOT
 
 <p align="center">
