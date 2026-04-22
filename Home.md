@@ -22,7 +22,7 @@ Welcome to the readme.md wiki!
 # 🤖 BOT
 
 <p align="center">
-  <img src="https://media.giphy.com/media/bcKmIWkUMCjVm/giphy.gif" width="300">
+  <img src="https://media.giphy.com/media/bcKmIWkUMCjVm/giphy.gif" width="700">
 </p>
 
 ## Features
