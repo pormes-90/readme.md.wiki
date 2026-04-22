@@ -2,6 +2,14 @@ Welcome to the readme.md wiki!
 
 # 📚 Wiki (struktur halaman GitHub Wiki)
 
+## 🐍 contribution_snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
+</p>
+
+---
+
 ## 🧭 Home
 - Intro project
 - cara install singkat
